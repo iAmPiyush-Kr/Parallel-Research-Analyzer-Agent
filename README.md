@@ -134,18 +134,6 @@ AI_Research_Agent/
 
 ---
 
-## ??? Development Status
-
-> **Work in Progress:** The search and analysis node implementations are currently stubbed out (returning empty results). The graph architecture and state management are fully defined and ready for the search API integrations to be plugged in.
-
-**Planned integrations:**
-- [ ] Google Custom Search API / SerpAPI
-- [ ] Bing Search API
-- [ ] Reddit API (PRAW)
-- [ ] Full LLM-powered analysis at each node
-
----
-
 ## ?? License
 
-This project is for personal/educational use. Add a license of your choice before sharing publicly.
+None
